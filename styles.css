@@ -1,0 +1,13 @@
+/* CSS by Angelina Romero */
+/* Color Palette
+Deep Turquoise= #007E89
+Pale Turquoise= #B8FFEE
+Yellow Peach= #FFCB71
+Burnt Orange= #B64926
+Deep Rust= #6E1700
+*/
+
+/* GLOBAL (base) MOBILE FIRST */
+body {
+    background-color: #007E89;
+}

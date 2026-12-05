@@ -91,6 +91,20 @@ section {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
 }
 
+.back-button {
+    position: fixed;
+    bottom: 50px;
+    left: 20px;
+    z-index: 100;
+}
+
+.next-button {
+    position: fixed;
+    bottom: 50px;
+    right: 20px;
+    z-index: 100;
+}
+
 .gallery p {
     margin-right: 4rem;
     }

@@ -22,6 +22,7 @@ body {
 header {
     background-color: #005B63;
     color: #FFD48A;
+    font-weight: bold;
     text-align: center;
     padding: 1rem;
 }
@@ -62,7 +63,7 @@ main a {
     background-color: #6E1700;
     color: #B8FFEE;
     text-decoration: none;
-    padding: 0.5rem;
+    padding: 0.7rem;
     display: inline-block;
     text-transform:uppercase;
 }
@@ -70,6 +71,12 @@ main a {
 main a:hover {
     background-color: #B8FFEE;
     color: #6E1700;
+}
+
+nav a.active {
+    text-decoration: underline;
+    text-underline-offset: 5pt; 
+    text-decoration-thickness: 3pt;
 }
 
 section {
@@ -84,16 +91,18 @@ section {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
 }
 
-img {
-    display: block;
-    margin-top: 0.5rem;
-    max-width: 100%;
+.gallery p {
+    margin-right: 4rem;
+    }
+
+.gallery img {
+    width: 200px;
 }
 
-aside {
-    background-color: #D9A441;
-    padding: 1rem;
-    margin: 1rem;
+img {
+    display: inline;
+    margin-top: 0.5rem;
+    max-width: 100%;
 }
 
 footer {
@@ -101,6 +110,25 @@ footer {
     color: #FFD48A;
     text-align: center;
     padding: 1rem;
+}
+
+footer a {
+    background-color: #6E1700;
+    color: #B8FFEE;
+    text-decoration: none;
+    padding: 0.7rem;
+    display: inline-block;
+    text-transform:uppercase;
+}
+
+footer a:hover {
+    background-color: #B8FFEE;
+    color: #6E1700;
+}
+
+footer p.copyright {
+    font-size: 6pt;
+    font-weight: light;
 }
 /* =========== MEDIA QUERY (MEDIUM) =========*/
 @media screen and (min-width: 817px){
@@ -117,5 +145,16 @@ footer {
 
     .card-row section {
         width: 30%;
+    }
+
+    .gallery {
+    margin: 0 4rem 0 4rem;
+    }
+
+    .gallery p {
+    margin-right: 55%;
+    }
+    .gallery img {
+    width: 250px;
     }
 }

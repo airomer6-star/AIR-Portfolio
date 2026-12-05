@@ -1,13 +1,18 @@
 /* CSS by Angelina Romero */
 /* Color Palette
-Deep Turquoise= #007E89
+Deep Turquoise= #005B63
 Pale Turquoise= #B8FFEE
-Yellow Peach= #FFCB71
+Yellow Peach= #FFD48A
 Burnt Orange= #B64926
 Deep Rust= #6E1700
 */
 
 /* GLOBAL (base) MOBILE FIRST */
 body {
-    background-color: #007E89;
+    font-family: Futura, sans-serif;
+    margin: 0;
+    background-color: #005B63;
+    color: #FFD48A;
+    display: grid;
+    grid-template-columns: 1fr;
 }
